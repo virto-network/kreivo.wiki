@@ -1,0 +1,1 @@
+The Valiu/Valibre Liquidity Network(VLN for short) is a decentralized remittances platform where liquidity providers meet to enable users around the world send fiat and crypto assets that can be easily converted from/into any local currency.
