@@ -25,6 +25,7 @@ _TODO_
 
 ## Valibre's custom blockchain
 _TODO_
+![Valiu Liquidity Network](vln.svg)
 
 ### Substrate
 _TODO_
