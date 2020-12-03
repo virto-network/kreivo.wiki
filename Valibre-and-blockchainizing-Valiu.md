@@ -12,15 +12,22 @@ At the time of this writing, Valiu's architecture looks quite "normal" for a fas
 Current system works, money arrives to its destination but it could use some improvements.
 
 ### Security
+_TODO_
 
 ### Transparency
+_TODO_
 
 ### Scalability and performance
+_TODO_
 
 ### Interoperabiliy
+_TODO_
 
 ## Valibre's custom blockchain
+_TODO_
 
 ### Substrate
+_TODO_
 
 ### Polkadot
+_TODO_
